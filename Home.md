@@ -11,4 +11,4 @@ Welcome to the DevKits wiki!
 
 
 
-Privacy policy
+[Privacy Policy](https://github.com/Developer-Kits/DevKits/wiki/Privacy-Policy)
